@@ -1,17 +1,141 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="/src/style.css" rel="stylesheet">
+  <meta name="theme-color" content="#002d65">
+  <title>Ford Showcase</title>
+  <link href="./style.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ford: {
+              50: "#f2f8ff",
+              100: "#dceeff",
+              200: "#c7e0ff",
+              300: "#8fc4f5",
+              400: "#66a8e8",
+              500: "#338be0",
+              600: "#0a6ccb",
+              700: "#0057b8",
+              800: "#003478",
+              900: "#002d65",
+              950: "#001f4d"
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <h1 class="text-3xl font-bold underline">
-    Welcome To Ford!
-  </h1>
-  <div class="text-3xl text-black font-timesnewroman" >
-    <div class="space-y-0.5"> 
-  The best American car brand to shop for!
-  </div>
+<body class="bg-black text-slate-900 antialiased">
+  <header class="border-b border-white/10 bg-ford-950 text-white">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3" aria-label="Ford Showcase home">
+        <img src="./ford.jpg" alt="Ford logo" class="h-10 w-16 rounded-full object-cover">
+        <span class="text-sm font-bold uppercase tracking-[0.2em]">Ford Showcase</span>
+      </a>
+      <div class="flex items-center gap-6 text-sm font-medium text-ford-100">
+        <a class="transition hover:text-white" href="#vehicles">Vehicles</a>
+        <a class="transition hover:text-white" href="#about">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="relative isolate overflow-hidden bg-gradient-to-br from-ford-950 via-ford-900 to-ford-800 text-white">
+      <div class="absolute -right-24 -top-32 -z-10 h-96 w-96 rounded-full bg-ford-500/20 blur-3xl" aria-hidden="true"></div>
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-6 py-16 sm:py-20 lg:grid-cols-2 lg:px-8 lg:py-28">
+        <div>
+          <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-ford-300/30 bg-white/5 px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-ford-100">
+            Built for the road ahead
+          </p>
+          <h1 class="text-blue-950 max-w-xl text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+            Find your next adventure.
+          </h1>
+          <p class="mt-6 max-w-lg text-lg leading-8 text-ford-100">
+            Explore a few of Ford's iconic vehicles, made for everyday drives and the journeys beyond.
+          </p>
+          <a href="#vehicles" class="mt-9 inline-flex items-center rounded-full bg-blue-950 px-6 py-3 font-bold text-ford-950 shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-ford-100">
+            Explore vehicles <span class="ml-2" aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="relative">
+          <div class="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-ford-500/30 to-ford-300/10 blur-xl" aria-hidden="true"></div>
+          <img src="./car1.jpg" alt="Ford Bronco ready for an outdoor adventure" class="relative aspect-[4/3] w-full rounded-3xl object-cover shadow-2xl shadow-black/40 ring-1 ring-white/20">
+          <p class="absolute bottom-4 left-4 rounded-full bg-ford-950/80 px-4 py-2 text-sm font-semibold text-white backdrop-blur">Adventure starts here</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="vehicles" class="mx-auto max-w-7xl px-6 py-16 sm:py-20 lg:px-8">
+      <div class="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-[0.2em] text-ford-700">Made to move you</p>
+          <h2 class="mt-2 text-3xl font-black tracking-tight text-ford-950 sm:text-4xl">Meet the lineup</h2>
+        </div>
+        <p class="max-w-md leading-7 text-slate-600">From off-road exploring to comfortable everyday driving, find a Ford for your kind of journey.</p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2">
+        <article class="group overflow-hidden rounded-3xl bg-white shadow-lg shadow-ford-950/10 ring-1 ring-ford-900/5 transition hover:-translate-y-1 hover:shadow-xl">
+          <img src="./car1.jpg" alt="Ford Bronco" class="aspect-[16/9] w-full object-cover transition duration-500 group-hover:scale-[1.02]">
+          <div class="p-6 sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-ford-600">Adventure</p>
+            <h3 class="mt-2 text-2xl font-extrabold text-ford-950">Ford Bronco</h3>
+            <p class="mt-3 leading-7 text-slate-600">A bold companion for taking the scenic route and going beyond the pavement.</p>
+          </div>
+        </article>
+        <article class="group overflow-hidden rounded-3xl bg-white shadow-lg shadow-ford-950/10 ring-1 ring-ford-900/5 transition hover:-translate-y-1 hover:shadow-xl">
+          <img src="./car2.jpg" alt="Ford Escape" class="aspect-[16/9] w-full object-cover transition duration-500 group-hover:scale-[1.02]">
+          <div class="p-6 sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-ford-600">Everyday versatility</p>
+            <h3 class="mt-2 text-2xl font-extrabold text-ford-950">Ford Escape</h3>
+            <p class="mt-3 leading-7 text-slate-600">Room for your plans, with the comfort and flexibility to make each day count.</p>
+          </div>
+        </article>
+      </div>
+
+      <article class="group mt-6 overflow-hidden rounded-3xl bg-white shadow-lg shadow-ford-950/10 ring-1 ring-ford-900/5 transition hover:-translate-y-1 hover:shadow-xl">
+        <img src="./car3.png" alt="Ford F-150" class="aspect-[16/9] w-full object-cover transition duration-500 group-hover:scale-[1.02]">
+        <div class="p-6 sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-ford-600">Performance</p>
+          <h3 class="mt-2 text-2xl font-extrabold text-ford-950">Ford F-150</h3>
+          <p class="mt-3 leading-7 text-slate-600">A classic American pickup truck that delivers an exhilarating driving experience. PErfect for work, road trips, and much more.</p>
+        </div>
+      </article>
+
+      <article class="group mt-6 overflow-hidden rounded-3xl bg-white shadow-lg shadow-ford-950/10 ring-1 ring-ford-900/5 transition hover:-translate-y-1 hover:shadow-xl">
+        <img src="./car4.png" alt="Ford Mustang" class="aspect-[16/9] w-full object-cover transition duration-500 group-hover:scale-[1.02]">
+        <div class="p-6 sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-ford-600">Iconic style</p>
+          <h3 class="mt-2 text-2xl font-extrabold text-ford-950">Ford Mustang</h3>
+          <p class="mt-3 leading-7 text-slate-600">A legendary sports car that combines performance, style, and innovation for an unforgettable driving experience.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="about" class="bg-white">
+      <div class="mx-auto grid max-w-7xl gap-10 px-6 py-16 sm:py-20 lg:grid-cols-[1fr_auto] lg:items-center lg:px-8">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-[0.2em] text-ford-700">Since 1903</p>
+          <h2 class="mt-2 text-3xl font-black tracking-tight text-ford-950">A legacy of moving forward</h2>
+          <p class="mt-5 max-w-3xl leading-7 text-slate-600">
+            Ford Motor Company was founded in 1903 and has grown into an American automaker with a long history of innovation. This independent showcase highlights a small selection of its vehicles.
+          </p>
+        </div>
+        <a href="https://www.ford.com/" target="_blank" rel="noopener noreferrer" class="inline-flex w-fit items-center rounded-full bg-ford-800 px-6 py-3 font-bold text-black transition hover:bg-ford-700">
+          Visit Ford.com <span class="ml-2" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-ford-950 px-6 py-6 text-center text-sm text-ford-200 font-bold">
+    <p>Ford Showcase · An independent fan page, not affiliated with Ford Motor Company.</p>
+  </footer>
 </body>
 </html>

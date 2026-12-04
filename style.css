@@ -1,1 +1,8 @@
-:root
+html {
+  scroll-behavior: smooth;
+}
+
+.text-blue-outline {
+  -webkit-text-stroke: 1px #66a8e8;
+  paint-order: stroke fill;
+}
